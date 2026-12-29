@@ -1,0 +1,10 @@
+.git
+.gitignore
+__pycache__
+*.pyc
+.env
+data
+instance
+tests
+static/uploads/*
+!static/uploads/.gitkeep
